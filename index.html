@@ -1,0 +1,294 @@
+<!DOCTYPE html>
+<html lang="en" class="no-js">
+<head>
+  <meta charset="UTF-8" />
+  <script>
+    // Set theme before paint to avoid a flash of the wrong mode.
+    (function () {
+      try {
+        var t = localStorage.getItem("wb-theme");
+        if (!t) t = window.matchMedia("(prefers-color-scheme: dark)").matches ? "dark" : "light";
+        document.documentElement.setAttribute("data-theme", t);
+      } catch (e) {}
+    })();
+  </script>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Waleed Badr — Software Engineer</title>
+  <meta name="description" content="Waleed Badr — Software Engineer at Google (Paris). Building ML and content-safety systems at scale. Previously Data Scientist at Dell Technologies." />
+  <meta name="author" content="Waleed Badr" />
+
+  <!-- Open Graph / social -->
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="Waleed Badr — Software Engineer" />
+  <meta property="og:description" content="Software Engineer at Google (Paris). Building ML and content-safety systems at scale." />
+  <meta property="og:url" content="https://wbadr.com" />
+  <meta name="twitter:card" content="summary" />
+
+  <link rel="icon" href="favicon.svg" type="image/svg+xml" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="assets/css/styles.css" />
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <!-- Inline SVG logo sprite (referenced via <use>) -->
+  <svg class="svg-sprite" aria-hidden="true" focusable="false" width="0" height="0">
+    <symbol id="logo-google" viewBox="0 0 48 48">
+      <path fill="#EA4335" d="M24 9.5c3.54 0 6.71 1.22 9.21 3.6l6.85-6.85C35.9 2.38 30.47 0 24 0 14.62 0 6.51 5.38 2.56 13.22l7.98 6.19C12.43 13.72 17.74 9.5 24 9.5z"/>
+      <path fill="#4285F4" d="M46.98 24.55c0-1.57-.15-3.09-.38-4.55H24v9.02h12.94c-.58 2.96-2.26 5.48-4.78 7.18l7.73 6c4.51-4.18 7.09-10.36 7.09-17.65z"/>
+      <path fill="#FBBC05" d="M10.53 28.59c-.48-1.45-.76-2.99-.76-4.59s.27-3.14.76-4.59l-7.98-6.19C.92 16.46 0 20.12 0 24c0 3.88.92 7.54 2.56 10.78l7.97-6.19z"/>
+      <path fill="#34A853" d="M24 48c6.48 0 11.93-2.13 15.89-5.81l-7.73-6c-2.15 1.45-4.92 2.3-8.16 2.3-6.26 0-11.57-4.22-13.47-9.91l-7.98 6.19C6.51 42.62 14.62 48 24 48z"/>
+    </symbol>
+    <symbol id="logo-dell" viewBox="0 0 64 64">
+      <circle cx="32" cy="32" r="29" fill="none" stroke="#0085C3" stroke-width="3.5"/>
+      <text x="32" y="33" text-anchor="middle" dominant-baseline="central"
+            font-family="Arial, Helvetica, sans-serif" font-weight="700"
+            font-size="19" letter-spacing="-0.5" fill="#0085C3">DELL</text>
+    </symbol>
+  </svg>
+
+  <header class="site-header">
+    <nav class="nav container" aria-label="Primary">
+      <a class="nav__brand" href="#top">WB</a>
+      <ul class="nav__links">
+        <li><a href="#about">About</a></li>
+        <li><a href="#experience">Experience</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+      <button id="theme-toggle" class="theme-toggle" type="button" aria-label="Toggle dark mode">
+        <span class="theme-toggle__icon" aria-hidden="true"></span>
+      </button>
+    </nav>
+  </header>
+
+  <main id="main">
+    <!-- Hero -->
+    <section id="top" class="hero container">
+      <div class="hero__glow" aria-hidden="true"></div>
+      <p class="hero__eyebrow">Paris, France</p>
+      <h1 class="hero__title">Waleed Badr</h1>
+      <p class="hero__role">
+        Software engineer who turns
+        <span class="rotator" aria-live="polite"><span class="rotator__word">machine learning</span><span class="rotator__caret" aria-hidden="true"></span></span>
+        into production.
+      </p>
+      <p class="hero__lead">
+        I take models from a promising notebook to systems that millions of
+        people rely on — designing the evaluation, training the classifiers,
+        and quietly fixing the infrastructure in between.
+      </p>
+      <div class="hero__actions">
+        <a class="btn btn--primary" href="#contact">Get in touch</a>
+        <a class="btn btn--ghost" href="#experience">View experience</a>
+      </div>
+
+      <div class="hero__now">
+        <div class="hero__now-block">
+          <span class="hero__now-label">Now</span>
+          <span class="brand brand--google">
+            <svg class="brand__icon" viewBox="0 0 48 48" aria-hidden="true"><use href="#logo-google"></use></svg>
+            <span class="brand__name">Google</span>
+          </span>
+        </div>
+        <span class="hero__now-sep" aria-hidden="true"></span>
+        <div class="hero__now-block">
+          <span class="stat"><span class="stat__num" data-count="5">0</span><span class="stat__plus">+</span></span>
+          <span class="hero__now-label">years building</span>
+        </div>
+        <span class="hero__now-sep" aria-hidden="true"></span>
+        <div class="hero__now-block">
+          <span class="hero__now-label">Before</span>
+          <span class="brand brand--dell">
+            <svg class="brand__icon" viewBox="0 0 512 512" aria-hidden="true"><use href="#logo-dell"></use></svg>
+            <span class="brand__name">Dell</span>
+          </span>
+        </div>
+      </div>
+    </section>
+
+    <!-- About -->
+    <section id="about" class="section container">
+      <h2 class="section__title"><span class="section__num">01</span> About</h2>
+      <div class="prose">
+        <p>
+          I'm a software engineer who moved from Cairo to Paris three years ago
+          to join Google. My work sits at the intersection of machine learning
+          and platform engineering: designing evaluation pipelines, training and
+          deploying classifiers, and solving the infrastructure problems that
+          stand between a promising model and a dependable production system.
+        </p>
+        <p>
+          Before Google I was a Data Scientist at Dell Technologies under the
+          office of the CTO, and before that a software engineer working across
+          distributed ledgers, backend services, and cross-platform apps. I have
+          a competitive-programming background and a Bachelor of Computer Science
+          from Ain Shams University.
+        </p>
+      </div>
+    </section>
+
+    <!-- Experience -->
+    <section id="experience" class="section container">
+      <h2 class="section__title"><span class="section__num">02</span> Experience</h2>
+      <ol class="timeline">
+        <li class="timeline__item">
+          <div class="timeline__head">
+            <h3 class="timeline__role">
+              <svg class="timeline__logo" viewBox="0 0 48 48" aria-hidden="true"><use href="#logo-google"></use></svg>
+              Software Engineer · <span class="timeline__org">Google</span>
+            </h3>
+            <span class="timeline__when">Paris, FR · Feb 2023 — Present</span>
+          </div>
+          <ul class="timeline__points">
+            <li>Designed and launched a production <strong>LLM-as-a-judge</strong> evaluation pipeline, cutting the annual budget by <strong>70%</strong> while maintaining quality.</li>
+            <li>Built a novel <strong>image content-safety classifier</strong> end to end — design, data pipeline, evaluation, and deployment — establishing infrastructure for a previously unsupported data type and enabling product teams to safely grow content distribution and engagement.</li>
+            <li>Led the development and retraining of an improved image safety classifier with superior precision/recall versus the previous production model, even with limited data — solving optimization for specialized hardware accelerators and large-scale data backfills, and sharing those solutions across teams.</li>
+            <li>Led the latest <strong>video content-safety model</strong> as primary owner and point of contact, collaborating with internal client teams across product areas.</li>
+          </ul>
+        </li>
+
+        <li class="timeline__item">
+          <div class="timeline__head">
+            <h3 class="timeline__role">
+              <svg class="timeline__logo" viewBox="0 0 512 512" aria-hidden="true"><use href="#logo-dell"></use></svg>
+              Data Scientist · <span class="timeline__org timeline__org--dell">Dell Technologies</span>
+            </h3>
+            <span class="timeline__when">Cairo, EG · Apr 2022 — Jan 2023</span>
+          </div>
+          <ul class="timeline__points">
+            <li>Worked under the office of the CTO, using data-driven approaches to give Dell leadership insight on the future state of technologies.</li>
+            <li>Researched, implemented, and documented new approaches to business problems with data science.</li>
+            <li>Applied advanced NLP — Classification, Named Entity Recognition (NER), and Few-Shot NER — and streamlined ML workflows with AutoML pipelines.</li>
+            <li>Presented technical findings and progress to stakeholders and management.</li>
+          </ul>
+        </li>
+
+        <li class="timeline__item">
+          <div class="timeline__head">
+            <h3 class="timeline__role">
+              <svg class="timeline__logo" viewBox="0 0 512 512" aria-hidden="true"><use href="#logo-dell"></use></svg>
+              Software Engineer Intern · <span class="timeline__org timeline__org--dell">Dell Technologies</span>
+            </h3>
+            <span class="timeline__when">Cairo, EG · Feb 2021 — Mar 2022</span>
+          </div>
+          <ul class="timeline__points">
+            <li>Delivered projects in an agile environment across distributed ledger technology, backend services, frontend interfaces, and cross-platform apps.</li>
+            <li>Managed the full project lifecycle — architecture selection, stack definition, and CI/CD setup for new applications.</li>
+            <li>Conducted R&amp;D including prototyping NDN, documenting the Quid tool, and automating Anthos installation across operating systems with Ansible.</li>
+            <li>Partnered with cross-departmental stakeholders to capture requirements, define user stories, and deliver demos and documentation.</li>
+          </ul>
+        </li>
+      </ol>
+    </section>
+
+    <!-- Projects -->
+    <section id="projects" class="section container">
+      <h2 class="section__title"><span class="section__num">03</span> Selected Projects</h2>
+      <div class="cards">
+        <article class="card">
+          <h3 class="card__title">Search Magician</h3>
+          <p class="card__body">A search engine that uses ML and NLP to process video content, letting users search inside videos and jump to the most relevant segment for their query.</p>
+          <ul class="card__tags"><li>NLP</li><li>Python</li></ul>
+        </article>
+        <article class="card">
+          <h3 class="card__title">Alvarium SDK</h3>
+          <p class="card__body">Open-source contribution to the Alvarium SDK, focused on the Python implementation and using the factory design pattern for structural integrity.</p>
+          <ul class="card__tags"><li>Open Source</li><li>Python</li></ul>
+        </article>
+        <article class="card">
+          <h3 class="card__title">Connect+</h3>
+          <p class="card__body">Cross-platform mobile app for Dell employees — contributed user migration between databases, cloud functions, and performance optimization.</p>
+          <ul class="card__tags"><li>Flutter</li><li>Cloud</li></ul>
+        </article>
+        <article class="card">
+          <h3 class="card__title">Connect4 Game AI</h3>
+          <p class="card__body">An AI opponent that uses the alpha-beta pruning algorithm to find optimal winning moves instead of arbitrary selections.</p>
+          <ul class="card__tags"><li>Algorithms</li><li>Python</li></ul>
+        </article>
+      </div>
+    </section>
+
+    <!-- Achievements -->
+    <section id="achievements" class="section container">
+      <h2 class="section__title"><span class="section__num">04</span> Achievements</h2>
+      <ul class="achievements">
+        <li class="achievement">
+          <span class="achievement__rank">2<sup>nd</sup></span>
+          <div>
+            <h3 class="achievement__title">Kaggle — CS Ain Shams: Autism Disorder Classification</h3>
+            <p>Ranked 2nd in the class by training CNNs (VGG16, Inception, Xception) on a 2,500-image dataset.</p>
+          </div>
+        </li>
+        <li class="achievement">
+          <span class="achievement__rank">20<sup>th</sup></span>
+          <div>
+            <h3 class="achievement__title">Arab Collegiate Programming Contest (ACPC) 2021</h3>
+            <p>20th of 150+ teams across universities in the Arab region and Africa.</p>
+          </div>
+        </li>
+        <li class="achievement">
+          <span class="achievement__rank">11<sup>th</sup></span>
+          <div>
+            <h3 class="achievement__title">Egyptian Collegiate Programming Contest (ECPC)</h3>
+            <p>11th of 150+ teams nationally in 2020; 31st of 150+ teams in 2019.</p>
+          </div>
+        </li>
+      </ul>
+    </section>
+
+    <!-- Skills -->
+    <section id="skills" class="section container">
+      <h2 class="section__title"><span class="section__num">05</span> Skills</h2>
+      <div class="skills">
+        <div class="skills__group">
+          <h3 class="skills__label">Languages</h3>
+          <ul class="chips">
+            <li>C++</li><li>Python</li><li>Golang</li><li>Java</li><li>C#</li><li>C</li><li>JavaScript</li>
+          </ul>
+        </div>
+        <div class="skills__group">
+          <h3 class="skills__label">Frameworks</h3>
+          <ul class="chips">
+            <li>React</li><li>TensorFlow</li><li>Firebase</li><li>React Native</li><li>Django</li>
+          </ul>
+        </div>
+        <div class="skills__group">
+          <h3 class="skills__label">Foundations</h3>
+          <ul class="chips">
+            <li>Machine Learning</li><li>Algorithms</li><li>Data Structures</li><li>OOP</li><li>Design Patterns</li><li>Databases</li><li>Unix</li><li>Git</li>
+          </ul>
+        </div>
+      </div>
+      <p class="education">
+        <strong>B.Sc. Computer Science</strong>, Ain Shams University — Cairo, Egypt · 2017–2021 · Grade: Excellent
+      </p>
+    </section>
+
+    <!-- Contact -->
+    <section id="contact" class="section container">
+      <h2 class="section__title"><span class="section__num">06</span> Contact</h2>
+      <div class="contact">
+        <p class="contact__lead">
+          I'm always happy to talk about ML systems, content safety, or
+          interesting engineering problems. The fastest way to reach me:
+        </p>
+        <div class="contact__actions">
+          <a class="btn btn--primary" href="https://www.linkedin.com/in/waleed-badr" target="_blank" rel="noopener">LinkedIn →</a>
+          <a class="btn btn--ghost" id="email-link" href="#">Email</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer container">
+    <p>© <span id="year"></span> Waleed Badr</p>
+    <p class="site-footer__note">Built from scratch · Paris</p>
+  </footer>
+
+  <script src="assets/js/main.js"></script>
+</body>
+</html>

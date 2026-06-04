@@ -1,0 +1,6 @@
+# Editor / OS cruft
+.DS_Store
+Thumbs.db
+
+# Local tooling (not part of the site)
+.claude/
